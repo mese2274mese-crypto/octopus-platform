@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -97,21 +96,21 @@ footer{text-align:center;background:#103640;color:white;padding:30px}
 <div class="panel" id="service">
 <h3>نموذج طلب الخدمة</h3>
 <form id="serviceForm">
-<div class="field"><label>الاسم الكامل</label><input required></div>
-<div class="field"><label>رقم الهاتف</label><input type="tel" required></div>
-<div class="field full"><label>العنوان بالتفصيل</label><textarea required placeholder="المحافظة والمنطقة والشارع ورقم العقار والدور والشقة"></textarea></div>
+<div class="field"><label>الاسم الكامل</label><input name="الاسم الكامل" required></div>
+<div class="field"><label>رقم الهاتف</label><input name="رقم الهاتف" type="tel" required></div>
+<div class="field full"><label>العنوان بالتفصيل</label><textarea name="العنوان بالتفصيل" required placeholder="المحافظة والمنطقة والشارع ورقم العقار والدور والشقة"></textarea></div>
 <div class="field"><label>مساحة الشقة</label>
-<select><option>أقل من 80 متر</option><option>80–100 متر</option><option>100–150 متر</option><option>150–200 متر</option><option>أكثر من 200 متر</option></select></div>
-<div class="field"><label>عدد الغرف</label><input type="number"></div>
-<div class="field"><label>عدد الحمامات</label><input type="number"></div>
+<select name="مساحة الشقة"><option>أقل من 80 متر</option><option>80–100 متر</option><option>100–150 متر</option><option>150–200 متر</option><option>أكثر من 200 متر</option></select></div>
+<div class="field"><label>عدد الغرف</label><input name="عدد الغرف" type="number" min="0"></div>
+<div class="field"><label>عدد الحمامات</label><input name="عدد الحمامات" type="number" min="0"></div>
 <div class="field"><label>نوع الخدمة</label>
-<select id="serviceType"><option>نظافة بالساعة</option><option>يومي</option><option>أسبوعي</option><option>تنظيف عميق</option><option>بعد التشطيب</option><option>مربية أطفال</option><option>رعاية مسنين</option></select></div>
-<div class="field full"><label>الإضافات المطلوبة</label><input placeholder="المطبخ والحمامات والشبابيك وكي الملابس"></div>
-<div class="field"><label>الموعد المفضل</label><input type="date"></div>
-<div class="field full"><label>ملاحظات</label><textarea></textarea></div>
-<div class="notice">نموذج تجريبي. لن تُرسل البيانات أو تُحفظ قبل ربط الموقع بنظام استقبال آمن.</div>
-<button class="btn green full" type="submit">إرسال طلب الخدمة</button>
-<div class="msg" id="serviceMsg"></div>
+<select id="serviceType" name="نوع الخدمة"><option>نظافة بالساعة</option><option>يومي</option><option>أسبوعي</option><option>تنظيف عميق</option><option>بعد التشطيب</option><option>مربية أطفال</option><option>رعاية مسنين</option></select></div>
+<div class="field full"><label>الإضافات المطلوبة</label><input name="الإضافات المطلوبة" placeholder="المطبخ والحمامات والشبابيك وكي الملابس"></div>
+<div class="field"><label>الموعد المفضل</label><input name="الموعد المفضل" type="date"></div>
+<div class="field full"><label>ملاحظات</label><textarea name="ملاحظات"></textarea></div>
+<div class="notice">سيتم فتح واتساب برسالة تحتوي على بيانات طلبك لمراجعتها وإرسالها. لن يتم إرسال الطلب إلا بعد ضغطك على زر الإرسال داخل واتساب.</div>
+<button class="btn green full" type="submit">إرسال طلب الخدمة عبر واتساب</button>
+<div class="msg" id="serviceMsg" aria-live="polite"></div>
 </form>
 </div>
 
@@ -119,22 +118,22 @@ footer{text-align:center;background:#103640;color:white;padding:30px}
 <h3>طلبات التوظيف</h3>
 <p>انضمي إلى فريق OCTOPUS</p>
 <form id="jobForm">
-<div class="field full"><label>الاسم الرباعي</label><input required></div>
-<div class="field"><label>السن</label><input type="number" min="18" required></div>
-<div class="field"><label>رقم الهاتف</label><input type="tel" required></div>
-<div class="field"><label>رقم قريب للطوارئ</label><input type="tel"></div>
+<div class="field full"><label>الاسم الرباعي</label><input name="الاسم الرباعي" required></div>
+<div class="field"><label>السن</label><input name="السن" type="number" min="18" required></div>
+<div class="field"><label>رقم الهاتف</label><input name="رقم الهاتف" type="tel" required></div>
+<div class="field"><label>رقم قريب للطوارئ</label><input name="رقم قريب للطوارئ" type="tel"></div>
 <div class="field"><label>الحالة الاجتماعية</label>
-<select><option>عزباء</option><option>متزوجة</option><option>مطلقة</option><option>أرملة</option></select></div>
-<div class="field full"><label>العنوان بالتفصيل</label><textarea required></textarea></div>
+<select name="الحالة الاجتماعية"><option>عزباء</option><option>متزوجة</option><option>مطلقة</option><option>أرملة</option></select></div>
+<div class="field full"><label>العنوان بالتفصيل</label><textarea name="العنوان بالتفصيل" required></textarea></div>
 <div class="field"><label>مجال العمل</label>
-<select><option>نظافة منزلية</option><option>مربية أطفال</option><option>جليسة مسنين</option><option>أكثر من مجال</option></select></div>
+<select name="مجال العمل"><option>نظافة منزلية</option><option>مربية أطفال</option><option>جليسة مسنين</option><option>أكثر من مجال</option></select></div>
 <div class="field"><label>نظام العمل</label>
-<select><option>زيارات يومية</option><option>دوام جزئي</option><option>دوام كامل</option><option>إقامة</option></select></div>
-<div class="field"><label>سنوات الخبرة</label><input type="number"></div>
-<div class="field full"><label>نبذة عن الخبرة السابقة</label><textarea></textarea></div>
-<div class="notice">لا نطلب صورة بطاقة أو مستند هوية. هذا نموذج تجريبي ولا يحفظ البيانات حاليًا.</div>
-<button class="btn green full" type="submit">إرسال طلب التوظيف</button>
-<div class="msg" id="jobMsg"></div>
+<select name="نظام العمل"><option>زيارات يومية</option><option>دوام جزئي</option><option>دوام كامل</option><option>إقامة</option></select></div>
+<div class="field"><label>سنوات الخبرة</label><input name="سنوات الخبرة" type="number" min="0"></div>
+<div class="field full"><label>نبذة عن الخبرة السابقة</label><textarea name="نبذة عن الخبرة السابقة"></textarea></div>
+<div class="notice">سيتم فتح واتساب برسالة تحتوي على بيانات التقديم. لا نطلب صورة بطاقة أو مستند هوية. لن يتم إرسال الطلب إلا بعد ضغطك على زر الإرسال داخل واتساب.</div>
+<button class="btn green full" type="submit">إرسال طلب التوظيف عبر واتساب</button>
+<div class="msg" id="jobMsg" aria-live="polite"></div>
 </form>
 </div>
 </div>
@@ -153,18 +152,53 @@ footer{text-align:center;background:#103640;color:white;padding:30px}
 </footer>
 
 <script>
-function choose(value){
-document.getElementById('serviceType').value=value;
+const whatsappNumber = '201036820732';
+
+function choose(value) {
+  const select = document.getElementById('serviceType');
+  if (value === 'نظافة منزلية') {
+    select.value = 'نظافة بالساعة';
+  } else {
+    select.value = value;
+  }
 }
-function demo(formId,msgId){
-document.getElementById(formId).addEventListener('submit',function(e){
-e.preventDefault();
-document.getElementById(msgId).textContent='تم التحقق من النموذج تجريبيًا فقط. لم يتم إرسال أو حفظ البيانات.';
-this.reset();
+
+function sendToWhatsApp(form, title, messageElementId) {
+  if (!form.reportValidity()) return;
+
+  const fields = form.querySelectorAll('.field');
+  let message = `*OCTOPUS - ${title}*\\n\\n`;
+
+  fields.forEach(field => {
+    const label = field.querySelector('label');
+    const input = field.querySelector('input, select, textarea');
+    if (!label || !input) return;
+
+    const value = input.value.trim();
+    if (value) {
+      message += `*${label.textContent.trim()}:* ${value}\\n`;
+    }
+  });
+
+  message += '\\n*منصة OCTOPUS للخدمات المنزلية*';
+  const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+
+  const status = document.getElementById(messageElementId);
+  status.textContent = 'جاري فتح واتساب لإرسال رسالتك...';
+
+  // فتح واتساب في نافذة/تطبيق خارجي؛ المستخدم يؤكد الإرسال من واتساب.
+  window.location.href = url;
+}
+
+document.getElementById('serviceForm').addEventListener('submit', function(event) {
+  event.preventDefault();
+  sendToWhatsApp(this, 'طلب خدمة منزلية', 'serviceMsg');
 });
-}
-demo('serviceForm','serviceMsg');
-demo('jobForm','jobMsg');
+
+document.getElementById('jobForm').addEventListener('submit', function(event) {
+  event.preventDefault();
+  sendToWhatsApp(this, 'طلب توظيف', 'jobMsg');
+});
 </script>
 </body>
 </html>
